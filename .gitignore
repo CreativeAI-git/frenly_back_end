@@ -1,0 +1,13 @@
+node_modules
+# Keep environment variables out of version control
+.env
+public
+
+# Sensitive credentials, certificates, and local documentation
+CREDENTIALS.md
+CREDENTIALS.pdf
+config/firebase-config.json
+*.pem
+*.p12
+*.key
+*.crt
